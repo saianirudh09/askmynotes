@@ -1,2 +1,2 @@
 Hello KMCE
-Welcome to GitHub APP
+Welcome to GitHub Desktop!
